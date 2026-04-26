@@ -1,5 +1,13 @@
 # Vehicle-Insurance-Analysis-Dashboard-Project-
-The dashboard helps in identifying high-risk customers, understand claim behavior across segments, and highlight profitable low-risk groups, enabling insurers to optimize pricing strategies, reduce risk exposure, and improve overall business performance.
+The Vehicle Insurance Analysis Dashboard is a Power BI project that analyzes customer risk profiles, claim frequency, and income patterns to support data-driven decision-making in the insurance industry.
+The dashboard analysis helps in identifying high-risk customers, understand claim behavior across segments, and highlight profitable low-risk groups, enabling insurers to optimize pricing strategies, reduce risk exposure, and improve overall business performance.
+📂 What it Contains
+Customer demographics (Age Category, Income Category)
+Risk classification (Low Risk, Medium Risk, High Risk)
+Claim data (Claim Frequency)
+Household income values
+Vehicle-related attributes (e.g., Car Color)
+Additional behavioral indicators (e.g., Kids Driving)
 📌 1. Business Context
 Insurance companies operate on a simple principle:
 . Price risk accurately while maximizing customer value.
@@ -85,4 +93,9 @@ Introduce safe-driving rewards
 Monitor high-claim segments (Adults/Elderly)
 💰 4. Revenue Optimization
 Upsell premium packages to low-risk customers
-Cross-sell insurance add-ons
+Cross-sell insurance add-ons.
+🔹 Tools Used
+Power BI → Dashboard design & visualization
+Power Query → Data cleaning and transformation
+DAX → KPI calculations (Avg Claim Frequency, Risk %, etc.)
+Excel/CSV Dataset → https://docs.google.com/spreadsheets/d/1IiaOffH0rZPapfLhuUXqoTBS6s8FaLF4/edit?usp=drivesdk&ouid=107737330306325874232&rtpof=true&sd=true
